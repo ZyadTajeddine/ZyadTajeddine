@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/hero-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/hero-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg"><img src="./assets/hero-light.svg" width="100%" alt="Zyad Tajeddine — Computer Science, EPFL. Machine Learning and Computer Systems. Graduate Student and Teaching Assistant. Open to Summer 2027 internships."></picture>
+  <picture><source media="(prefers-color-scheme: dark) and (max-width: 480px)" srcset="./assets/hero-mobile.svg"><source media="(max-width: 480px)" srcset="./assets/hero-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg"><img src="./assets/hero-light.svg" width="100%" alt="Zyad Tajeddine — Computer Science, EPFL. Machine Learning and Computer Systems. Graduate Student and Teaching Assistant. Open to Summer 2027 internships."></picture>
 </p>
 
 <p align="center">
@@ -20,17 +20,17 @@
 </picture>
 
 <p>
-  <a href="https://github.com/ZyadTajeddine/nano4m-site"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/project-nano4m-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/project-nano4m-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-nano4m.svg"><img src="./assets/project-nano4m-light.svg" width="100%" alt="nano4M — Structured Masking. Team project, COM-304 Foundation Models, EPFL: span, block and mixed masking for a 4M-style multimodal model on MultiCLEVR. Team result: no universal best policy; mixed masking led image-to-text generation."></picture></a>
+  <a href="https://github.com/ZyadTajeddine/nano4m-site"><picture><source media="(prefers-color-scheme: dark) and (max-width: 480px)" srcset="./assets/project-nano4m-mobile.svg"><source media="(max-width: 480px)" srcset="./assets/project-nano4m-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-nano4m.svg"><img src="./assets/project-nano4m-light.svg" width="100%" alt="nano4M — Structured Masking. Team project, COM-304 Foundation Models, EPFL: span, block and mixed masking for a 4M-style multimodal model on MultiCLEVR. Team result: no universal best policy; mixed masking led image-to-text generation."></picture></a>
   <sub>&nbsp;Team project · <a href="https://zyadtajeddine.github.io/nano4m-site/">Project site</a> · <a href="https://github.com/ZyadTajeddine/nano4m-site">Repository</a></sub>
 </p>
 
 <p>
-  <a href="https://github.com/ZyadTajeddine/spectre-cache-epfl"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/project-spectre-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/project-spectre-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-spectre.svg"><img src="./assets/project-spectre-light.svg" width="100%" alt="Spectre and Cache Architecture. Bachelor research project, VCA Lab, EPFL: Flush+Reload and Spectre v1 in C, measured on WSL2 and native Linux. LFENCE cut speculative leakage by 94 to 99 percent."></picture></a>
+  <a href="https://github.com/ZyadTajeddine/spectre-cache-epfl"><picture><source media="(prefers-color-scheme: dark) and (max-width: 480px)" srcset="./assets/project-spectre-mobile.svg"><source media="(max-width: 480px)" srcset="./assets/project-spectre-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-spectre.svg"><img src="./assets/project-spectre-light.svg" width="100%" alt="Spectre and Cache Architecture. Bachelor research project, VCA Lab, EPFL: Flush+Reload and Spectre v1 in C, measured on WSL2 and native Linux. LFENCE cut speculative leakage by 94 to 99 percent."></picture></a>
   <sub>&nbsp;Bachelor project · <a href="https://zyadtajeddine.github.io/spectre-cache-epfl/">Project site</a> · <a href="https://github.com/ZyadTajeddine/spectre-cache-epfl">Repository</a></sub>
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/project-campus-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/project-campus-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-campus.svg"><img src="./assets/project-campus-light.svg" width="100%" alt="Campus Foundation Model. Ongoing research project, Digital Humanities Lab, EPFL: a foundation model over heterogeneous campus data, toward a digital twin of EPFL. My contribution: the data pipeline. Code is private (institutional data)."></picture>
+  <picture><source media="(prefers-color-scheme: dark) and (max-width: 480px)" srcset="./assets/project-campus-mobile.svg"><source media="(max-width: 480px)" srcset="./assets/project-campus-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-campus.svg"><img src="./assets/project-campus-light.svg" width="100%" alt="Campus Foundation Model. Ongoing research project, Digital Humanities Lab, EPFL: a foundation model over heterogeneous campus data, toward a digital twin of EPFL. My contribution: the data pipeline. Code is private (institutional data)."></picture>
 </p>
 
 <br>
@@ -41,7 +41,7 @@
 </picture>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/experience-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/experience-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/experience.svg"><img src="./assets/experience-light.svg" width="100%" alt="Experience. Teaching Assistant, CS-233 Introduction to Machine Learning, Spring 2027 (incoming): selected to join the TA team. Research Project, Digital Humanities Lab (DHLAB), EPFL, since September 2026: campus foundation model toward a digital twin of EPFL; my part is the data pipeline. Teaching Assistant, CS-119 Information, Computation, Communication, Fall 2026: exam grading and student support. Bachelor Research Project, VCA Lab, EPFL, Spring 2026: Spectre v1 and cache side channels, supervised by Prof. Thomas Bourgeat."></picture>
+  <picture><source media="(prefers-color-scheme: dark) and (max-width: 480px)" srcset="./assets/experience-mobile.svg"><source media="(max-width: 480px)" srcset="./assets/experience-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/experience.svg"><img src="./assets/experience-light.svg" width="100%" alt="Experience. Teaching Assistant, CS-233 Introduction to Machine Learning, Spring 2027 (incoming): selected to join the TA team. Research Project, Digital Humanities Lab (DHLAB), EPFL, since September 2026: campus foundation model toward a digital twin of EPFL; my part is the data pipeline. Teaching Assistant, CS-119 Information, Computation, Communication, Fall 2026: exam grading and student support. Bachelor Research Project, VCA Lab, EPFL, Spring 2026: Spectre v1 and cache side channels, supervised by Prof. Thomas Bourgeat."></picture>
 </p>
 
 <br>
@@ -53,7 +53,7 @@
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-languages.svg"><img src="./assets/stack-languages-light.svg" height="44" alt="Languages:"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,c,cpp,java,scala,js&theme=dark"><img src="https://skillicons.dev/icons?i=py,c,cpp,java,scala,js&theme=light" height="44" alt="Python, C, C++, Java, Scala, JavaScript"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Ccpp%2Cjava%2Cscala%2Cjs&theme=dark"><img src="https://skillicons.dev/icons?i=py%2Cc%2Ccpp%2Cjava%2Cscala%2Cjs&theme=light" height="44" alt="Python, C, C++, Java, Scala, JavaScript"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-languages.svg"><img src="./assets/chip-languages-light.svg" height="44" alt="RISC-V assembly, Verilog, VHDL"></picture>
 </p>
 
@@ -73,7 +73,7 @@
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-tools.svg"><img src="./assets/stack-tools-light.svg" height="44" alt="Developer Tools:"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,bash,vscode,latex&theme=dark"><img src="https://skillicons.dev/icons?i=git,github,bash,vscode,latex&theme=light" height="44" alt="Git, GitHub, Bash, VS Code, LaTeX"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cbash%2Cvscode%2Clatex&theme=dark"><img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cbash%2Cvscode%2Clatex&theme=light" height="44" alt="Git, GitHub, Bash, VS Code, LaTeX"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-tools.svg"><img src="./assets/chip-tools-light.svg" height="44" alt="WSL2"></picture>
 </p>
 
