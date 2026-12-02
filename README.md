@@ -36,8 +36,8 @@
 </p>
 
 <p>
-  <a href="https://github.com/ZyadTajeddine/spectre-cache-epfl"><picture><source media="(max-width: 480px)" srcset="./assets/selected-work-spectre-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/selected-work-spectre.svg"><img src="./assets/selected-work-spectre-light.svg" width="100%" alt="Spectre and Cache Architecture. Bachelor research project, VCA Lab, EPFL: Flush+Reload and Spectre v1 in C, measured on WSL2 and native Linux. LFENCE cut speculative leakage by 94 to 99 percent."></picture></a>
-  <sub>&nbsp;Bachelor project · <a href="https://zyadtajeddine.github.io/spectre-cache-epfl/"><img src="./assets/nano4m-project-website.svg" width="135" height="28" alt="Project Website"></a> · <a href="https://github.com/ZyadTajeddine/spectre-cache-epfl">Repository</a></sub>
+  <a href="https://github.com/ZyadTajeddine/spectre-cache-epfl"><picture><source media="(max-width: 480px)" srcset="./assets/selected-work-spectre-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/selected-work-spectre.svg"><img src="./assets/selected-work-spectre-light.svg" width="100%" alt="Spectre and Cache Architecture. Bachelor research project, VCA Lab, EPFL: Flush+Reload and Spectre v1 in C, measured on WSL2 and native Linux. LFENCE cut speculative leakage by 94 to 99 percent."></picture></a><br>
+  <a href="https://zyadtajeddine.github.io/spectre-cache-epfl/"><img src="./assets/nano4m-project-website.svg" width="135" height="28" alt="Project Website"></a>
 </p>
 
 <p>
