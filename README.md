@@ -20,13 +20,13 @@
 </picture>
 
 <p>
-  <a href="https://github.com/ZyadTajeddine/nano4m-multimodal-learning"><picture><source media="(max-width: 480px)" srcset="./assets/project-nano4m-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-nano4m.svg"><img src="./assets/project-nano4m-light.svg" width="100%" alt="Nano4M — Multimodal Foundation Model. EPFL COM-304 project covering deep learning, Transformer architecture, multimodal generation, PyTorch and distributed GPU training."></picture></a>
-  <sub>&nbsp;EPFL COM-304 · <a href="https://zyadtajeddine.github.io/nano4m-site/">Project Website</a> · <a href="https://github.com/ZyadTajeddine/nano4m-multimodal-learning">Repository</a></sub>
+  <a href="https://github.com/ZyadTajeddine/nano4m-multimodal-learning"><picture><source media="(max-width: 480px)" srcset="./assets/project-nano4m-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-nano4m.svg"><img src="./assets/project-nano4m-light.svg" width="100%" alt="nano4M — Structured Masking. Team project, COM-304 Foundation Models, EPFL: span, block and mixed masking for a 4M-style multimodal model on MultiCLEVR. Team result: no universal best policy; mixed masking led image-to-text generation."></picture></a>
+  <sub>&nbsp;Team project · <a href="https://zyadtajeddine.github.io/nano4m-site/">Project Website</a> · <a href="https://github.com/ZyadTajeddine/nano4m-multimodal-learning">Repository</a></sub>
 </p>
 
 <p>
-  <a href="https://github.com/ZyadTajeddine/spectre-cache-epfl"><picture><source media="(max-width: 480px)" srcset="./assets/project-spectre-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-spectre.svg"><img src="./assets/project-spectre-light.svg" width="100%" alt="Spectre and Cache Side Channels. Bachelor research at the VCA Lab, EPFL, supervised by Prof. Thomas Bourgeat. Measured x86 cache timing and the effect of LFENCE on WSL2 and native Linux."></picture></a>
-  <sub>&nbsp;Bachelor research · <a href="https://vca.epfl.ch/">VCA Lab, EPFL</a> · <a href="https://zyadtajeddine.github.io/spectre-cache-epfl/">Project site</a> · <a href="https://github.com/ZyadTajeddine/spectre-cache-epfl">Repository</a></sub>
+  <a href="https://github.com/ZyadTajeddine/spectre-cache-epfl"><picture><source media="(max-width: 480px)" srcset="./assets/project-spectre-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-spectre.svg"><img src="./assets/project-spectre-light.svg" width="100%" alt="Spectre and Cache Architecture. Bachelor research project, VCA Lab, EPFL: Flush+Reload and Spectre v1 in C, measured on WSL2 and native Linux. LFENCE cut speculative leakage by 94 to 99 percent."></picture></a>
+  <sub>&nbsp;Bachelor project · <a href="https://zyadtajeddine.github.io/spectre-cache-epfl/">Project site</a> · <a href="https://github.com/ZyadTajeddine/spectre-cache-epfl">Repository</a></sub>
 </p>
 
 <p>
