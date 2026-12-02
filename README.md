@@ -8,7 +8,8 @@
 </p>
 
 <p align="center">
-  MSc student and Teaching Assistant at EPFL, with interests spanning Artificial Intelligence, Software Engineering and Quantitative Finance.
+  MSc student in Computer Science and Teaching Assistant at EPFL, holding a BSc in Communication Systems.<br>
+  My interests lie at the intersection of Artificial Intelligence, Software Engineering and Quantitative Finance.
 </p>
 
 <br>
