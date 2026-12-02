@@ -15,8 +15,19 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-work-dark.svg">
-  <img src="./assets/section-work-light.svg" width="100%" height="40" alt="Selected Work">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-professional-experience-dark.svg">
+  <img src="./assets/section-professional-experience-light.svg" width="100%" height="40" alt="Professional &amp; Research Experience">
+</picture>
+
+<p>
+  <picture><source media="(max-width: 480px)" srcset="./assets/experience-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/experience.svg"><img src="./assets/experience-light.svg" width="100%" alt="Experience. Teaching Assistant, CS-233 Introduction to Machine Learning, Spring 2027 (incoming): selected to join the TA team. Research Project, Digital Humanities Lab (DHLAB), EPFL, since September 2026: campus foundation model toward a digital twin of EPFL; my part is the data pipeline. Teaching Assistant, CS-119 Information, Computation, Communication, Fall 2026: exam grading and student support. Bachelor Research Project, VCA Lab, EPFL, Spring 2026: Spectre v1 and cache side channels, supervised by Prof. Thomas Bourgeat."></picture>
+</p>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-selected-projects-dark.svg">
+  <img src="./assets/section-selected-projects-light.svg" width="100%" height="40" alt="Selected Projects">
 </picture>
 
 <p>
@@ -30,18 +41,12 @@
 </p>
 
 <p>
-  <picture><source media="(max-width: 480px)" srcset="./assets/project-campus-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-campus.svg"><img src="./assets/project-campus-light.svg" width="100%" alt="Campus Foundation Model. Ongoing research project, Digital Humanities Lab, EPFL: a foundation model over heterogeneous campus data, toward a digital twin of EPFL. My contribution: the data pipeline. Code is private (institutional data)."></picture>
+  <a href="https://github.com/Fayroth/lauzhack-2026"><picture><source media="(max-width: 480px)" srcset="./assets/project-energyguard-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-energyguard.svg"><img src="./assets/project-energyguard-light.svg" width="100%" alt="EnergyGuard — Multimodal AI for Fatigue Detection. LauzHack 2026 · Applied AI &amp; Software Engineering. Team project at EPFL. Desktop input metrics, calibration tests, and MX Master 4 haptic feedback. Kotlin, Computer Vision, Sensor Fusion, LLM, and Bluetooth HID."></picture></a>
+  <sub>&nbsp;Team project · <a href="https://github.com/Fayroth/lauzhack-2026">Repository</a></sub>
 </p>
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-experience-dark.svg">
-  <img src="./assets/section-experience-light.svg" width="100%" height="40" alt="Experience">
-</picture>
-
 <p>
-  <picture><source media="(max-width: 480px)" srcset="./assets/experience-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/experience.svg"><img src="./assets/experience-light.svg" width="100%" alt="Experience. Teaching Assistant, CS-233 Introduction to Machine Learning, Spring 2027 (incoming): selected to join the TA team. Research Project, Digital Humanities Lab (DHLAB), EPFL, since September 2026: campus foundation model toward a digital twin of EPFL; my part is the data pipeline. Teaching Assistant, CS-119 Information, Computation, Communication, Fall 2026: exam grading and student support. Bachelor Research Project, VCA Lab, EPFL, Spring 2026: Spectre v1 and cache side channels, supervised by Prof. Thomas Bourgeat."></picture>
+  <picture><source media="(max-width: 480px)" srcset="./assets/project-campus-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-campus.svg"><img src="./assets/project-campus-light.svg" width="100%" alt="Campus Foundation Model. Ongoing research project, Digital Humanities Lab, EPFL: a foundation model over heterogeneous campus data, toward a digital twin of EPFL. My contribution: the data pipeline. Code is private (institutional data)."></picture>
 </p>
 
 <br>
