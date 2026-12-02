@@ -46,6 +46,11 @@
 </p>
 
 <p>
+  <a href="https://github.com/Momoxglhn5/bsa-hackathon-DeFiNe"><picture><source media="(max-width: 480px)" srcset="./assets/project-define-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-define.svg"><img src="./assets/project-define-light.svg" width="100%" alt="DeFiNe · DeFi Risk Intelligence. Quantitative finance and machine learning. Team project, BSA Hackathon, EPFL 2026: a risk analytics platform combining dependency graphs, Monte Carlo simulations and time-series forecasting for decentralized finance. Monte Carlo, time-series ML, Python, FastAPI and React."></picture></a>
+  <sub>&nbsp;Team project · <a href="https://github.com/Momoxglhn5/bsa-hackathon-DeFiNe">Repository</a></sub>
+</p>
+
+<p>
   <picture><source media="(max-width: 480px)" srcset="./assets/project-campus-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-campus.svg"><img src="./assets/project-campus-light.svg" width="100%" alt="Campus Foundation Model. Ongoing research project, Digital Humanities Lab, EPFL: a foundation model over heterogeneous campus data, toward a digital twin of EPFL. My contribution: the data pipeline. Code is private (institutional data)."></picture>
 </p>
 
