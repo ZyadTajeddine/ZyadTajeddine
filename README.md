@@ -20,8 +20,8 @@
 </picture>
 
 <p>
-  <a href="https://zyadtajeddine.github.io/nano4m-site/"><picture><source media="(max-width: 480px)" srcset="./assets/project-nano4m-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-nano4m.svg"><img src="./assets/project-nano4m-light.svg" width="100%" alt="Nano4M — Multimodal Foundation Model. EPFL COM-304 project covering deep learning, Transformer architecture, multimodal generation, PyTorch and distributed GPU training."></picture></a>
-  <sub>&nbsp;EPFL COM-304 · <a href="https://zyadtajeddine.github.io/nano4m-site/">Project site</a> · <a href="https://zyadtajeddine.github.io/nano4m-site/extension.html">Team research extension</a></sub>
+  <a href="https://github.com/ZyadTajeddine/nano4m-multimodal-learning"><picture><source media="(max-width: 480px)" srcset="./assets/project-nano4m-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-nano4m.svg"><img src="./assets/project-nano4m-light.svg" width="100%" alt="Nano4M — Multimodal Foundation Model. EPFL COM-304 project covering deep learning, Transformer architecture, multimodal generation, PyTorch and distributed GPU training."></picture></a>
+  <sub>&nbsp;EPFL COM-304 · <a href="https://zyadtajeddine.github.io/nano4m-site/">Project Website</a> · <a href="https://github.com/ZyadTajeddine/nano4m-multimodal-learning">Repository</a></sub>
 </p>
 
 <p>
