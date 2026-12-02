@@ -31,8 +31,8 @@
 </picture>
 
 <p>
-  <a href="https://github.com/ZyadTajeddine/nano4m-multimodal-learning"><picture><source media="(max-width: 480px)" srcset="./assets/selected-work-nano4m-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/selected-work-nano4m.svg"><img src="./assets/selected-work-nano4m-light.svg" width="100%" alt="nano4M — Structured Masking. Team project, COM-304 Foundation Models, EPFL: span, block and mixed masking for a 4M-style multimodal model on MultiCLEVR. Team result: no universal best policy; mixed masking led image-to-text generation."></picture></a>
-  <sub>&nbsp;Team project · <a href="https://zyadtajeddine.github.io/nano4m-site/">Project Website</a> · <a href="https://github.com/ZyadTajeddine/nano4m-multimodal-learning">Repository</a></sub>
+  <a href="https://github.com/ZyadTajeddine/nano4m-multimodal-learning"><picture><source media="(max-width: 480px)" srcset="./assets/selected-work-nano4m-mobile-auto.svg?v=multimodal"><source media="(prefers-color-scheme: dark)" srcset="./assets/selected-work-nano4m.svg?v=multimodal"><img src="./assets/selected-work-nano4m-light.svg?v=multimodal" width="100%" alt="Nano4M · Multimodal Foundation Model. MULTIMODAL AI · FOUNDATION MODELS. A compact Transformer-based model designed to learn unified representations and generate across visual and textual modalities. Model capabilities: Cross-modal learning &amp; conditional multimodal generation. PyTorch · Transformers · Multimodal AI · Distributed GPU Training."></picture></a><br>
+  <a href="https://zyadtajeddine.github.io/nano4m-site/"><img src="./assets/nano4m-project-website.svg" width="135" height="28" alt="Project Website"></a>
 </p>
 
 <p>
