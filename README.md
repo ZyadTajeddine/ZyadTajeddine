@@ -8,8 +8,7 @@
 </p>
 
 <p align="center">
-  MSc student at EPFL, after a B.Sc. in Communication Systems.<br>
-  I work across AI, computer systems and software engineering, from multimodal foundation models to cache side channels.
+  MSc student and Teaching Assistant at EPFL, with interests spanning Artificial Intelligence, Software Engineering and Quantitative Finance.
 </p>
 
 <br>
