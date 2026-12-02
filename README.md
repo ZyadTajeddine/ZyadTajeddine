@@ -20,8 +20,8 @@
 </picture>
 
 <p>
-  <a href="https://github.com/ZyadTajeddine/nano4m-site"><picture><source media="(max-width: 480px)" srcset="./assets/project-nano4m-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-nano4m.svg"><img src="./assets/project-nano4m-light.svg" width="100%" alt="nano4M — Structured Masking. Team project, COM-304 Foundation Models, EPFL: span, block and mixed masking for a 4M-style multimodal model on MultiCLEVR. Team result: no universal best policy; mixed masking led image-to-text generation."></picture></a>
-  <sub>&nbsp;Team project · <a href="https://zyadtajeddine.github.io/nano4m-site/">Project site</a> · <a href="https://github.com/ZyadTajeddine/nano4m-site">Repository</a></sub>
+  <a href="https://zyadtajeddine.github.io/nano4m-site/"><picture><source media="(max-width: 480px)" srcset="./assets/project-nano4m-mobile-auto.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-nano4m.svg"><img src="./assets/project-nano4m-light.svg" width="100%" alt="Nano4M — Multimodal Foundation Model. EPFL COM-304 project covering deep learning, Transformer architecture, multimodal generation, PyTorch and distributed GPU training."></picture></a>
+  <sub>&nbsp;EPFL COM-304 · <a href="https://zyadtajeddine.github.io/nano4m-site/">Project site</a> · <a href="https://zyadtajeddine.github.io/nano4m-site/extension.html">Team research extension</a></sub>
 </p>
 
 <p>
